@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-06-26T21:24:55",
+  "asof": "2026-06-26",
+  "pred_date": null,
+  "up": 0.55,
+  "dn": 0.45,
+  "vol_thr": 0.015,
+  "markets": [
+    {
+      "key": "kospi",
+      "name": "코스피",
+      "feat_date": "2026-06-26",
+      "feat_price": 8411.21,
+      "pred_date": null,
+      "pred_price": null,
+      "trend200": 0.5924902224800592,
+      "proba": 0.7189720713853629,
+      "lr": 0.8611111111111112,
+      "gb": 0.5768330316596145,
+      "signal": "상승 ▲",
+      "etf": "KODEX 레버리지 (122630)",
+      "code": "up",
+      "disagree": true,
+      "reco": {
+        "tier": "strong_up",
+        "primary": {
+          "name": "KODEX 레버리지",
+          "code": "122630",
+          "lev": "+2x",
+          "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+        },
+        "alt": {
+          "name": "KODEX 200",
+          "code": "069500",
+          "lev": "+1x",
+          "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+        },
+        "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+        "warning": ""
+      },
+      "actual_up": null,
+      "actual_ret": null,
+      "hit": null,
+      "vol_prob": 0.6628235841828075,
+      "vol_thr": 0.015,
+      "vol_level": "alert",
+      "vol_actual_big": null,
+      "vol_actual_ret": null
+    },
+    {
+      "key": "kosdaq",
+      "name": "코스닥",
+      "feat_date": "2026-06-26",
+      "feat_price": 851.37,
+      "pred_date": null,
+      "pred_price": null,
+      "trend200": -0.15018427047850835,
+      "proba": 0.6069432407311928,
+      "lr": 0.5898955147808359,
+      "gb": 0.6239909666815496,
+      "signal": "중립 ─",
+      "etf": "현금 / 관망",
+      "code": "flat",
+      "disagree": false,
+      "reco": {
+        "tier": "neutral",
+        "primary": null,
+        "alt": null,
+        "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+        "warning": ""
+      },
+      "actual_up": null,
+      "actual_ret": null,
+      "hit": null,
+      "vol_prob": 0.8821348779526085,
+      "vol_thr": 0.015,
+      "vol_level": "alert",
+      "vol_actual_big": null,
+      "vol_actual_ret": null
+    }
+  ]
+}
