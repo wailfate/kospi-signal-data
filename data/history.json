@@ -1,8 +1,1354 @@
 {
-  "generated_at": "2026-06-26T21:33:49",
+  "generated_at": "2026-07-23T14:28:29",
   "vol_thr": 0.015,
   "count": 20,
   "days": [
+    {
+      "pred_date": "2026-07-22",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-21",
+          "feat_price": 6747.95,
+          "pred_date": "2026-07-22",
+          "pred_price": 6797.7,
+          "trend200": 0.20153324113616256,
+          "proba": 0.525048146310926,
+          "lr": 0.522398124605519,
+          "gb": 0.527698168016333,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.007372609459169066,
+          "hit": null,
+          "vol_prob": 0.6563633356077994,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.007372609459169066
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-21",
+          "feat_price": 753.34,
+          "pred_date": "2026-07-22",
+          "pred_price": 751.09,
+          "trend200": -0.24835593450497628,
+          "proba": 0.5297991728935988,
+          "lr": 0.5512563714852704,
+          "gb": 0.5083419743019272,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.0029866992327501896,
+          "hit": null,
+          "vol_prob": 0.6833454608454608,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": -0.0029866992327501896
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-21",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-20",
+          "feat_price": 6516.27,
+          "pred_date": "2026-07-21",
+          "pred_price": 6747.95,
+          "trend200": 0.16370226571800872,
+          "proba": 0.7318927344679521,
+          "lr": 0.7241019214703425,
+          "gb": 0.7396835474655618,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.035554082320100155,
+          "hit": true,
+          "vol_prob": 0.6815607580824972,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.035554082320100155
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-20",
+          "feat_price": 749.64,
+          "pred_date": "2026-07-21",
+          "pred_price": 753.34,
+          "trend200": -0.25245697032967973,
+          "proba": 0.5879335419433471,
+          "lr": 0.570010055304173,
+          "gb": 0.6058570285825212,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.004935702470519221,
+          "hit": null,
+          "vol_prob": 0.6986947837716938,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.004935702470519221
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-20",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-16",
+          "feat_price": 6820.6,
+          "pred_date": "2026-07-20",
+          "pred_price": 6516.27,
+          "trend200": 0.2213825100570972,
+          "proba": 0.5456672490224854,
+          "lr": 0.5435638296308708,
+          "gb": 0.5477706684141,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.044619241708940605,
+          "hit": null,
+          "vol_prob": 0.4555662068428026,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.044619241708940605
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-16",
+          "feat_price": 791.84,
+          "pred_date": "2026-07-20",
+          "pred_price": 749.64,
+          "trend200": -0.21079790799253495,
+          "proba": 0.5706206950158563,
+          "lr": 0.572209033499356,
+          "gb": 0.5690323565323565,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.05329359466558903,
+          "hit": null,
+          "vol_prob": 0.5846417124426043,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.05329359466558903
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-16",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-15",
+          "feat_price": 7284.41,
+          "pred_date": "2026-07-16",
+          "pred_price": 6820.6,
+          "trend200": 0.3084297695887688,
+          "proba": 0.5406281824935816,
+          "lr": 0.5539032030801442,
+          "gb": 0.527353161907019,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.06367159454231697,
+          "hit": null,
+          "vol_prob": 0.6839540607054964,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.06367159454231697
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-15",
+          "feat_price": 829.43,
+          "pred_date": "2026-07-16",
+          "pred_price": 791.84,
+          "trend200": -0.17355425426555982,
+          "proba": 0.5408872900728854,
+          "lr": 0.5618970775824983,
+          "gb": 0.5198775025632724,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.04532028019242118,
+          "hit": null,
+          "vol_prob": 0.430731209965814,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.04532028019242118
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-15",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-14",
+          "feat_price": 6856.83,
+          "pred_date": "2026-07-15",
+          "pred_price": 7284.41,
+          "trend200": 0.23588404110251715,
+          "proba": 0.5328011842663007,
+          "lr": 0.44355697263028865,
+          "gb": 0.6220453959023129,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.06235826176235948,
+          "hit": null,
+          "vol_prob": 0.6556897697746087,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.06235826176235948
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-14",
+          "feat_price": 783.98,
+          "pred_date": "2026-07-15",
+          "pred_price": 829.43,
+          "trend200": -0.21892793131172628,
+          "proba": 0.5566759978858785,
+          "lr": 0.570254747828694,
+          "gb": 0.543097247943063,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.05797341768922659,
+          "hit": null,
+          "vol_prob": 0.7211592670894997,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.05797341768922659
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-14",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-13",
+          "feat_price": 6806.93,
+          "pred_date": "2026-07-14",
+          "pred_price": 6856.83,
+          "trend200": 0.23071596331137778,
+          "proba": 0.6918358690830602,
+          "lr": 0.795787545787546,
+          "gb": 0.5878841923785744,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": true,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.007330764382768695,
+          "hit": true,
+          "vol_prob": 0.6812890812890813,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.007330764382768695
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-13",
+          "feat_price": 799.36,
+          "pred_date": "2026-07-14",
+          "pred_price": 783.98,
+          "trend200": -0.20387747206597007,
+          "proba": 0.5755081691066273,
+          "lr": 0.5845399698340875,
+          "gb": 0.566476368379167,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.019240392313851107,
+          "hit": null,
+          "vol_prob": 0.6871390013495277,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.019240392313851107
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-13",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-10",
+          "feat_price": 7475.94,
+          "pred_date": "2026-07-13",
+          "pred_price": 6806.93,
+          "trend200": 0.3558566335505333,
+          "proba": 0.55308954859017,
+          "lr": 0.559590763139746,
+          "gb": 0.546588334040594,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "mod_up",
+            "primary": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "alt": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.08948841215954106,
+          "hit": false,
+          "vol_prob": 0.5870215125802353,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.08948841215954106
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-10",
+          "feat_price": 837.43,
+          "pred_date": "2026-07-13",
+          "pred_price": 799.36,
+          "trend200": -0.16615980710643585,
+          "proba": 0.591170902066155,
+          "lr": 0.6025234025234024,
+          "gb": 0.5798184016089075,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.04546051610283841,
+          "hit": null,
+          "vol_prob": 0.5508280610551364,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.04546051610283841
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-10",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-09",
+          "feat_price": 7291.91,
+          "pred_date": "2026-07-10",
+          "pred_price": 7475.94,
+          "trend200": 0.32745405196924793,
+          "proba": 0.6466799912557066,
+          "lr": 0.752978502978503,
+          "gb": 0.5403814795329102,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": true,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.02523755778664305,
+          "hit": true,
+          "vol_prob": 0.7007575757575758,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.02523755778664305
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-09",
+          "feat_price": 794.0,
+          "pred_date": "2026-07-10",
+          "pred_price": 837.43,
+          "trend200": -0.20939312657934672,
+          "proba": 0.5370071142566596,
+          "lr": 0.574852159334918,
+          "gb": 0.4991620691784013,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.05469773299748115,
+          "hit": null,
+          "vol_prob": 0.71173949030155,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.05469773299748115
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-09",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-08",
+          "feat_price": 7246.79,
+          "pred_date": "2026-07-09",
+          "pred_price": 7291.91,
+          "trend200": 0.3240335989793446,
+          "proba": 0.6366968457612046,
+          "lr": 0.7112525038293861,
+          "gb": 0.562141187693023,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.0062262049817918275,
+          "hit": true,
+          "vol_prob": 0.6167251461988303,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.0062262049817918275
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-08",
+          "feat_price": 785.0,
+          "pred_date": "2026-07-09",
+          "pred_price": 794.0,
+          "trend200": -0.21850640545998212,
+          "proba": 0.584938809381826,
+          "lr": 0.5744097261234875,
+          "gb": 0.5954678926401645,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.01146496815286624,
+          "hit": null,
+          "vol_prob": 0.8979894855274662,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.01146496815286624
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-08",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-07",
+          "feat_price": 7656.31,
+          "pred_date": "2026-07-08",
+          "pred_price": 7246.79,
+          "trend200": 0.40396871913441945,
+          "proba": 0.6767445463296813,
+          "lr": 0.7557972344591287,
+          "gb": 0.5976918582002337,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.05348790736007303,
+          "hit": false,
+          "vol_prob": 0.5933171912832929,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.05348790736007303
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-07",
+          "feat_price": 831.23,
+          "pred_date": "2026-07-08",
+          "pred_price": 785.0,
+          "trend200": -0.17264689391978127,
+          "proba": 0.5312238341939884,
+          "lr": 0.5769740007121901,
+          "gb": 0.48547366767578676,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.055616375732348455,
+          "hit": null,
+          "vol_prob": 0.760553478628563,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.055616375732348455
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-07",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-06",
+          "feat_price": 8051.33,
+          "pred_date": "2026-07-07",
+          "pred_price": 7656.31,
+          "trend200": 0.48243553899904645,
+          "proba": 0.6482222576555215,
+          "lr": 0.7559179975082116,
+          "gb": 0.5405265178028315,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": true,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.049062701441873524,
+          "hit": false,
+          "vol_prob": 0.7932090910442282,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": -0.004575722583373132
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-06",
+          "feat_price": 847.07,
+          "pred_date": "2026-07-07",
+          "pred_price": 831.23,
+          "trend200": -0.15682777440586526,
+          "proba": 0.5576365608630238,
+          "lr": 0.5776784519916021,
+          "gb": 0.5375946697344455,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.01869975326714446,
+          "hit": null,
+          "vol_prob": 0.6953110294278199,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.02457364608882895
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-06",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-03",
+          "feat_price": 8088.34,
+          "pred_date": "2026-07-06",
+          "pred_price": 8051.33,
+          "trend200": 0.495923991169019,
+          "proba": 0.6043671583359285,
+          "lr": 0.656671118764264,
+          "gb": 0.5520631979075931,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.004575722583373132,
+          "hit": false,
+          "vol_prob": 0.7932090910442282,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": -0.004575722583373132
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-03",
+          "feat_price": 868.41,
+          "pred_date": "2026-07-06",
+          "pred_price": 847.07,
+          "trend200": -0.135432483868694,
+          "proba": 0.519994325359145,
+          "lr": 0.5513804432076436,
+          "gb": 0.4886082075106466,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.02457364608882895,
+          "hit": null,
+          "vol_prob": 0.6953110294278199,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.02457364608882895
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-03",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-02",
+          "feat_price": 7648.09,
+          "pred_date": "2026-07-03",
+          "pred_price": 8088.34,
+          "trend200": 0.42092265973489496,
+          "proba": 0.5933131632755532,
+          "lr": 0.5730528802234228,
+          "gb": 0.6135734463276835,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "mod_up",
+            "primary": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "alt": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.05756339164418822,
+          "hit": true,
+          "vol_prob": 0.6476010101010101,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.05756339164418822
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-02",
+          "feat_price": 866.72,
+          "pred_date": "2026-07-03",
+          "pred_price": 868.41,
+          "trend200": -0.13684435806558604,
+          "proba": 0.572765103822417,
+          "lr": 0.5735007754085807,
+          "gb": 0.5720294322362532,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.0019498800073840528,
+          "hit": null,
+          "vol_prob": 0.622047071702244,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.0019498800073840528
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-02",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-07-01",
+          "feat_price": 8303.41,
+          "pred_date": "2026-07-02",
+          "pred_price": 7648.09,
+          "trend200": 0.5490964901964177,
+          "proba": 0.6498227014950311,
+          "lr": 0.7559324873309041,
+          "gb": 0.5437129156591581,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": true,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.07892179237204955,
+          "hit": false,
+          "vol_prob": 0.5916651884700665,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.07892179237204955
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-07-01",
+          "feat_price": 929.35,
+          "pred_date": "2026-07-02",
+          "pred_price": 866.72,
+          "trend200": -0.07414962184439033,
+          "proba": 0.5918638298672506,
+          "lr": 0.6053268765133172,
+          "gb": 0.578400783221184,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.06739118738903538,
+          "hit": null,
+          "vol_prob": 0.5394095953797446,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.06739118738903538
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-07-01",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-06-30",
+          "feat_price": 8476.48,
+          "pred_date": "2026-07-01",
+          "pred_price": 8303.41,
+          "trend200": 0.5889900547340081,
+          "proba": 0.643239692002935,
+          "lr": 0.7128619234686454,
+          "gb": 0.5736174605372245,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.02041767337385325,
+          "hit": false,
+          "vol_prob": 0.5638568961759627,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.02041767337385325
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-06-30",
+          "feat_price": 916.18,
+          "pred_date": "2026-07-01",
+          "pred_price": 929.35,
+          "trend200": -0.08665424886762652,
+          "proba": 0.6140062524285241,
+          "lr": 0.5818335494038994,
+          "gb": 0.646178955453149,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.014374904494750096,
+          "hit": null,
+          "vol_prob": 0.4324266109477377,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.014374904494750096
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-06-30",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-06-29",
+          "feat_price": 8394.65,
+          "pred_date": "2026-06-30",
+          "pred_price": 8476.48,
+          "trend200": 0.5815566714080491,
+          "proba": 0.5705144433890439,
+          "lr": 0.5751752399439232,
+          "gb": 0.5658536468341646,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": false,
+          "reco": {
+            "tier": "mod_up",
+            "primary": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "alt": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.009747875134758388,
+          "hit": true,
+          "vol_prob": 0.6451515151515151,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": 0.009747875134758388
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-06-29",
+          "feat_price": 920.57,
+          "pred_date": "2026-06-30",
+          "pred_price": 916.18,
+          "trend200": -0.08167736506833656,
+          "proba": 0.6185931759803833,
+          "lr": 0.6320544554455446,
+          "gb": 0.6051318965152221,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.004768784557393935,
+          "hit": null,
+          "vol_prob": 0.6660528057378806,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": -0.004768784557393935
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-06-29",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-06-26",
+          "feat_price": 8411.21,
+          "pred_date": "2026-06-29",
+          "pred_price": 8394.65,
+          "trend200": 0.5924902224800592,
+          "proba": 0.7078609602742518,
+          "lr": 0.8611111111111112,
+          "gb": 0.5546108094373924,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": true,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.0019688011594051202,
+          "hit": false,
+          "vol_prob": 0.645521528280149,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": false,
+          "vol_actual_ret": -0.0019688011594051202
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-06-26",
+          "feat_price": 851.37,
+          "pred_date": "2026-06-29",
+          "pred_price": 920.57,
+          "trend200": -0.15018427047850835,
+          "proba": 0.6069432407311928,
+          "lr": 0.5898955147808359,
+          "gb": 0.6239909666815496,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 1,
+          "actual_ret": 0.08128075924686096,
+          "hit": null,
+          "vol_prob": 0.8727272727272727,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": 0.08128075924686096
+        }
+      ]
+    },
+    {
+      "pred_date": "2026-06-26",
+      "markets": [
+        {
+          "key": "kospi",
+          "name": "코스피",
+          "feat_date": "2026-06-25",
+          "feat_price": 8930.3,
+          "pred_date": "2026-06-26",
+          "pred_price": 8411.21,
+          "trend200": 0.6991574421975284,
+          "proba": 0.6563369594118027,
+          "lr": 0.7671945304739087,
+          "gb": 0.5454793883496968,
+          "signal": "상승 ▲",
+          "etf": "KODEX 레버리지 (122630)",
+          "code": "up",
+          "disagree": true,
+          "reco": {
+            "tier": "strong_up",
+            "primary": {
+              "name": "KODEX 레버리지",
+              "code": "122630",
+              "lev": "+2x",
+              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
+            },
+            "alt": {
+              "name": "KODEX 200",
+              "code": "069500",
+              "lev": "+1x",
+              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
+            },
+            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.05812682664636126,
+          "hit": false,
+          "vol_prob": 0.7346504559270517,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.05812682664636126
+        },
+        {
+          "key": "kosdaq",
+          "name": "코스닥",
+          "feat_date": "2026-06-25",
+          "feat_price": 887.81,
+          "pred_date": "2026-06-26",
+          "pred_price": 851.37,
+          "trend200": -0.11357658782249869,
+          "proba": 0.5709902708456791,
+          "lr": 0.5657814439064119,
+          "gb": 0.5761990977849464,
+          "signal": "중립 ─",
+          "etf": "현금 / 관망",
+          "code": "flat",
+          "disagree": false,
+          "reco": {
+            "tier": "neutral",
+            "primary": null,
+            "alt": null,
+            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
+            "warning": ""
+          },
+          "actual_up": 0,
+          "actual_ret": -0.041044818148027074,
+          "hit": null,
+          "vol_prob": 0.7601126997342269,
+          "vol_thr": 0.015,
+          "vol_level": "alert",
+          "vol_actual_big": true,
+          "vol_actual_ret": -0.041044818148027074
+        }
+      ]
+    },
     {
       "pred_date": "2026-06-25",
       "markets": [
@@ -41,7 +1387,7 @@
           "actual_up": 1,
           "actual_ret": 0.0542177919542155,
           "hit": true,
-          "vol_prob": 0.7706400289479269,
+          "vol_prob": 0.7803299902944032,
           "vol_thr": 0.015,
           "vol_level": "alert",
           "vol_actual_big": true,
@@ -72,7 +1418,7 @@
           "actual_up": 0,
           "actual_ret": -0.02364430172328469,
           "hit": null,
-          "vol_prob": 0.7242773892773894,
+          "vol_prob": 0.7187312113174181,
           "vol_thr": 0.015,
           "vol_level": "alert",
           "vol_actual_big": true,
@@ -91,8 +1437,8 @@
           "pred_date": "2026-06-24",
           "pred_price": 8471.02,
           "trend200": 0.5774951430603905,
-          "proba": 0.8467512702946483,
-          "lr": 0.9716071157526951,
+          "proba": 0.8467512702946478,
+          "lr": 0.9716071157526942,
           "gb": 0.7218954248366014,
           "signal": "상승 ▲",
           "etf": "KODEX 레버리지 (122630)",
@@ -118,7 +1464,7 @@
           "actual_up": 1,
           "actual_ret": 0.032567675625073234,
           "hit": true,
-          "vol_prob": 0.7637137366480754,
+          "vol_prob": 0.7907794361525704,
           "vol_thr": 0.015,
           "vol_level": "alert",
           "vol_actual_big": true,
@@ -149,1467 +1495,11 @@
           "actual_up": 1,
           "actual_ret": 0.019954684134960488,
           "hit": null,
-          "vol_prob": 0.9,
+          "vol_prob": 0.909090909090909,
           "vol_thr": 0.015,
           "vol_level": "alert",
           "vol_actual_big": true,
           "vol_actual_ret": 0.019954684134960488
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-23",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-22",
-          "feat_price": 9114.55,
-          "pred_date": "2026-06-23",
-          "pred_price": 8203.84,
-          "trend200": 0.7610688010805207,
-          "proba": 0.5348480067971203,
-          "lr": 0.5273816956985274,
-          "gb": 0.5423143178957132,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.09991826255821723,
-          "hit": null,
-          "vol_prob": 0.7180090880547658,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.0068633580854622345
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-22",
-          "feat_price": 968.4,
-          "pred_date": "2026-06-23",
-          "pred_price": 891.52,
-          "trend200": -0.031723987743369375,
-          "proba": 0.5652001706311869,
-          "lr": 0.585361820461141,
-          "gb": 0.5450385208012328,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.07938868236266006,
-          "hit": null,
-          "vol_prob": 0.7280406025999878,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.0018725623066655483
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-22",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-19",
-          "feat_price": 9052.42,
-          "pred_date": "2026-06-22",
-          "pred_price": 9114.55,
-          "trend200": 0.7591692100594858,
-          "proba": 0.7899891288049183,
-          "lr": 0.8450854700854702,
-          "gb": 0.7348927875243664,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.0068633580854622345,
-          "hit": true,
-          "vol_prob": 0.7180090880547658,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.0068633580854622345
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-19",
-          "feat_price": 966.59,
-          "pred_date": "2026-06-22",
-          "pred_price": 968.4,
-          "trend200": -0.032634753491448065,
-          "proba": 0.5816372548231523,
-          "lr": 0.584381490152028,
-          "gb": 0.5788930194942766,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.0018725623066655483,
-          "hit": null,
-          "vol_prob": 0.7280406025999878,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.0018725623066655483
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-19",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-18",
-          "feat_price": 9063.84,
-          "pred_date": "2026-06-19",
-          "pred_price": 9052.42,
-          "trend200": 0.7715628303842699,
-          "proba": 0.6733509979311438,
-          "lr": 0.7506172839506172,
-          "gb": 0.5960847119116705,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.0012599516319793391,
-          "hit": false,
-          "vol_prob": 0.6403080681051151,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": -0.0012599516319793391
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-18",
-          "feat_price": 1000.93,
-          "pred_date": "2026-06-19",
-          "pred_price": 966.59,
-          "trend200": 0.0026828400067577807,
-          "proba": 0.5502129503304973,
-          "lr": 0.5610675117407471,
-          "gb": 0.5393583889202476,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.034308093473069956,
-          "hit": false,
-          "vol_prob": 0.5320175602373727,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.034308093473069956
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-18",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-17",
-          "feat_price": 8864.24,
-          "pred_date": "2026-06-18",
-          "pred_price": 9063.84,
-          "trend200": 0.742655671444066,
-          "proba": 0.6280265783912166,
-          "lr": 0.6988179669030733,
-          "gb": 0.5572351898793598,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.022517440863514482,
-          "hit": true,
-          "vol_prob": 0.5978565113047872,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.022517440863514482
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-17",
-          "feat_price": 1031.96,
-          "pred_date": "2026-06-18",
-          "pred_price": 1000.93,
-          "trend200": 0.034924800823158186,
-          "proba": 0.5526357491726552,
-          "lr": 0.5770692096779054,
-          "gb": 0.528202288667405,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.030068994922283876,
-          "hit": false,
-          "vol_prob": 0.4314863674146304,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.030068994922283876
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-17",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-16",
-          "feat_price": 8726.6,
-          "pred_date": "2026-06-17",
-          "pred_price": 8864.24,
-          "trend200": 0.7252846318797532,
-          "proba": 0.5671314551776254,
-          "lr": 0.7725064180624436,
-          "gb": 0.3617564922928073,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": true,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.01577246579423819,
-          "hit": true,
-          "vol_prob": 0.42534518070391025,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.01577246579423819
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-16",
-          "feat_price": 1018.68,
-          "pred_date": "2026-06-17",
-          "pred_price": 1031.96,
-          "trend200": 0.02285811970446261,
-          "proba": 0.5625723240550058,
-          "lr": 0.5864964157706094,
-          "gb": 0.5386482323394023,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.013036478580123356,
-          "hit": true,
-          "vol_prob": 0.49255088195386704,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.013036478580123356
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-16",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-15",
-          "feat_price": 8545.98,
-          "pred_date": "2026-06-16",
-          "pred_price": 8726.6,
-          "trend200": 0.6988948023328985,
-          "proba": 0.7030331216816776,
-          "lr": 0.8507936507936508,
-          "gb": 0.5552725925697045,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": true,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.02113508339593606,
-          "hit": true,
-          "vol_prob": 0.5255425930002201,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.02113508339593606
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-15",
-          "feat_price": 1034.03,
-          "pred_date": "2026-06-16",
-          "pred_price": 1018.68,
-          "trend200": 0.03942241957048975,
-          "proba": 0.5310791959273939,
-          "lr": 0.5817056051933865,
-          "gb": 0.48045278666140145,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.014844830420780886,
-          "hit": null,
-          "vol_prob": 0.429493546347688,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": -0.014844830420780886
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-15",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-12",
-          "feat_price": 8123.62,
-          "pred_date": "2026-06-15",
-          "pred_price": 8545.98,
-          "trend200": 0.6235174829825216,
-          "proba": 0.6978756875528109,
-          "lr": 0.848607367475292,
-          "gb": 0.5471440076303298,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": true,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.05199159980402812,
-          "hit": true,
-          "vol_prob": 0.4099361641270997,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.05199159980402812
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-12",
-          "feat_price": 1029.05,
-          "pred_date": "2026-06-15",
-          "pred_price": 1034.03,
-          "trend200": 0.035555098238358784,
-          "proba": 0.6114332407769947,
-          "lr": 0.6449186991869919,
-          "gb": 0.5779477823669974,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.004839414994412428,
-          "hit": true,
-          "vol_prob": 0.4086698523194305,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.004839414994412428
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-12",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-11",
-          "feat_price": 7763.95,
-          "pred_date": "2026-06-12",
-          "pred_price": 8123.62,
-          "trend200": 0.5592704840587968,
-          "proba": 0.5509913294999573,
-          "lr": 0.5273843392393606,
-          "gb": 0.574598319760554,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.046325646095093376,
-          "hit": true,
-          "vol_prob": 0.6583297006684103,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.046325646095093376
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-11",
-          "feat_price": 996.93,
-          "pred_date": "2026-06-12",
-          "pred_price": 1029.05,
-          "trend200": 0.004318267333639936,
-          "proba": 0.619554284087791,
-          "lr": 0.6261057173678531,
-          "gb": 0.613002850807729,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.03221891206002425,
-          "hit": true,
-          "vol_prob": 0.7601048080572395,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.03221891206002425
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-11",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-10",
-          "feat_price": 7730.82,
-          "pred_date": "2026-06-11",
-          "pred_price": 7763.95,
-          "trend200": 0.5597811074372825,
-          "proba": 0.6544292898321888,
-          "lr": 0.7259771989139135,
-          "gb": 0.582881380750464,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.004285444493598467,
-          "hit": true,
-          "vol_prob": 0.6464705882352941,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.004285444493598467
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-10",
-          "feat_price": 951.63,
-          "pred_date": "2026-06-11",
-          "pred_price": 996.93,
-          "trend200": -0.04040033284433886,
-          "proba": 0.5619489378753991,
-          "lr": 0.6026297867882026,
-          "gb": 0.5212680889625957,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.04760253459853092,
-          "hit": null,
-          "vol_prob": 0.7526984126984126,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.04760253459853092
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-10",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-09",
-          "feat_price": 8096.93,
-          "pred_date": "2026-06-10",
-          "pred_price": 7730.82,
-          "trend200": 0.6411379542619999,
-          "proba": 0.47151671657982414,
-          "lr": 0.5830918904827079,
-          "gb": 0.35994154267694034,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": true,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.04521590281748766,
-          "hit": null,
-          "vol_prob": 0.6657894736842105,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.04521590281748766
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-09",
-          "feat_price": 967.81,
-          "pred_date": "2026-06-10",
-          "pred_price": 951.63,
-          "trend200": -0.023396565011015724,
-          "proba": 0.5437061484144056,
-          "lr": 0.5929026713834572,
-          "gb": 0.4945096254453539,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.016718157489589824,
-          "hit": null,
-          "vol_prob": 0.7861698314885525,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.016718157489589824
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-09",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-08",
-          "feat_price": 7484.41,
-          "pred_date": "2026-06-09",
-          "pred_price": 8096.93,
-          "trend200": 0.5245388265517461,
-          "proba": 0.6683164240730031,
-          "lr": 0.7545787545787546,
-          "gb": 0.5820540935672515,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.08183945027062922,
-          "hit": true,
-          "vol_prob": 0.645822803756428,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.08183945027062922
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-08",
-          "feat_price": 911.39,
-          "pred_date": "2026-06-09",
-          "pred_price": 967.81,
-          "trend200": -0.0795929562740254,
-          "proba": 0.5673780888112177,
-          "lr": 0.5729991342896819,
-          "gb": 0.5617570433327534,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.061905441139358475,
-          "hit": null,
-          "vol_prob": 0.9,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.061905441139358475
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-08",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-05",
-          "feat_price": 8160.59,
-          "pred_date": "2026-06-08",
-          "pred_price": 7484.41,
-          "trend200": 0.6695114503429493,
-          "proba": 0.6229759137475874,
-          "lr": 0.7038578106539273,
-          "gb": 0.5420940168412476,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.08285920503296951,
-          "hit": false,
-          "vol_prob": 0.6360476190476191,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.08285920503296951
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-05",
-          "feat_price": 1002.44,
-          "pred_date": "2026-06-08",
-          "pred_price": 911.39,
-          "trend200": 0.012897866603319263,
-          "proba": 0.5770263993822149,
-          "lr": 0.5958670999292348,
-          "gb": 0.558185698835195,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.09082837875583583,
-          "hit": false,
-          "vol_prob": 0.6507936507936508,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.09082837875583583
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-05",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-04",
-          "feat_price": 8639.41,
-          "pred_date": "2026-06-05",
-          "pred_price": 8160.59,
-          "trend200": 0.7764872051131861,
-          "proba": 0.6202064909584013,
-          "lr": 0.7068248753362466,
-          "gb": 0.533588106580556,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.055422766137965374,
-          "hit": false,
-          "vol_prob": 0.6202753041804719,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.055422766137965374
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-04",
-          "feat_price": 1049.73,
-          "pred_date": "2026-06-05",
-          "pred_price": 1002.44,
-          "trend200": 0.06174840801712955,
-          "proba": 0.5756011767428081,
-          "lr": 0.56802948173539,
-          "gb": 0.5831728717502261,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.045049679441380164,
-          "hit": false,
-          "vol_prob": 0.6286360062659304,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.045049679441380164
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-04",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-02",
-          "feat_price": 8801.49,
-          "pred_date": "2026-06-04",
-          "pred_price": 8639.41,
-          "trend200": 0.8199969954455046,
-          "proba": 0.7143982260724455,
-          "lr": 0.8438155136268345,
-          "gb": 0.5849809385180564,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": true,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.018415063813058907,
-          "hit": false,
-          "vol_prob": 0.6078817016317016,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.018415063813058907
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-02",
-          "feat_price": 1026.03,
-          "pred_date": "2026-06-04",
-          "pred_price": 1049.73,
-          "trend200": 0.03909674548413755,
-          "proba": 0.5764118138694042,
-          "lr": 0.5689185536356643,
-          "gb": 0.5839050741031441,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.02309873980292987,
-          "hit": true,
-          "vol_prob": 0.6475641025641026,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.02309873980292987
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-02",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-06-01",
-          "feat_price": 8788.38,
-          "pred_date": "2026-06-02",
-          "pred_price": 8801.49,
-          "trend200": 0.8279714462738992,
-          "proba": 0.6516641246519537,
-          "lr": 0.7694556905083222,
-          "gb": 0.5338725587955852,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": true,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.0014917425054448152,
-          "hit": true,
-          "vol_prob": 0.6264449291166849,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": 0.0014917425054448152
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-06-01",
-          "feat_price": 1050.03,
-          "pred_date": "2026-06-02",
-          "pred_price": 1026.03,
-          "trend200": 0.06470693181978926,
-          "proba": 0.5481936549157238,
-          "lr": 0.528596965020902,
-          "gb": 0.5677903448105456,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.022856489814576775,
-          "hit": null,
-          "vol_prob": 0.6601020408163266,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.022856489814576775
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-06-01",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-05-29",
-          "feat_price": 8476.15,
-          "pred_date": "2026-06-01",
-          "pred_price": 8788.38,
-          "trend200": 0.7734839321506264,
-          "proba": 0.6216055738672863,
-          "lr": 0.7168498168498169,
-          "gb": 0.5263613308847558,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.03683629949918288,
-          "hit": true,
-          "vol_prob": 0.6059563624781016,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.03683629949918288
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-05-29",
-          "feat_price": 1074.8,
-          "pred_date": "2026-06-01",
-          "pred_price": 1050.03,
-          "trend200": 0.09135714291879227,
-          "proba": 0.5438580509550864,
-          "lr": 0.524839212078663,
-          "gb": 0.5628768898315099,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.02304614812058059,
-          "hit": null,
-          "vol_prob": 0.6699356199356201,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.02304614812058059
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-05-29",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-05-28",
-          "feat_price": 8185.29,
-          "pred_date": "2026-05-29",
-          "pred_price": 8476.15,
-          "trend200": 0.7220499835858791,
-          "proba": 0.7280387591700122,
-          "lr": 0.8132183908045977,
-          "gb": 0.6428591275354266,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 1,
-          "actual_ret": 0.03553447709244262,
-          "hit": true,
-          "vol_prob": 0.5615564022243287,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": 0.03553447709244262
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-05-28",
-          "feat_price": 1104.36,
-          "pred_date": "2026-05-29",
-          "pred_price": 1074.8,
-          "trend200": 0.12290928228866216,
-          "proba": 0.539259698143645,
-          "lr": 0.5659857915547701,
-          "gb": 0.5125336047325201,
-          "signal": "중립 ─",
-          "etf": "현금 / 관망",
-          "code": "flat",
-          "disagree": false,
-          "reco": {
-            "tier": "neutral",
-            "primary": null,
-            "alt": null,
-            "sizing": "확신 부족 → 베팅 없음(현금). 데이 트레이더는 '안 하는 것'도 포지션",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.026766634068600803,
-          "hit": null,
-          "vol_prob": 0.6774036281179139,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.026766634068600803
-        }
-      ]
-    },
-    {
-      "pred_date": "2026-05-28",
-      "markets": [
-        {
-          "key": "kospi",
-          "name": "코스피",
-          "feat_date": "2026-05-27",
-          "feat_price": 8228.7,
-          "pred_date": "2026-05-28",
-          "pred_price": 8185.29,
-          "trend200": 0.7402088745513629,
-          "proba": 0.6973233251845672,
-          "lr": 0.8465851172273191,
-          "gb": 0.5480615331418152,
-          "signal": "상승 ▲",
-          "etf": "KODEX 레버리지 (122630)",
-          "code": "up",
-          "disagree": true,
-          "reco": {
-            "tier": "strong_up",
-            "primary": {
-              "name": "KODEX 레버리지",
-              "code": "122630",
-              "lev": "+2x",
-              "note": "코스피200 일일 2배. 국내 최대 유동성 상승베팅, 데이트레이딩 대표"
-            },
-            "alt": {
-              "name": "KODEX 200",
-              "code": "069500",
-              "lev": "+1x",
-              "note": "코스피200 1배. 변동성 부담 적은 보수적 상승"
-            },
-            "sizing": "확신 높음 → 2배 가능. 단 초고변동성이라 비중은 평소의 절반으로",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.0052754384046083125,
-          "hit": false,
-          "vol_prob": 0.5594827586206896,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": false,
-          "vol_actual_ret": -0.0052754384046083125
-        },
-        {
-          "key": "kosdaq",
-          "name": "코스닥",
-          "feat_date": "2026-05-27",
-          "feat_price": 1133.13,
-          "pred_date": "2026-05-28",
-          "pred_price": 1104.36,
-          "trend200": 0.15392652541157759,
-          "proba": 0.5800854504045672,
-          "lr": 0.5827012910346244,
-          "gb": 0.5774696097745099,
-          "signal": "상승 ▲",
-          "etf": "KODEX 코스닥150레버리지 (233740)",
-          "code": "up",
-          "disagree": false,
-          "reco": {
-            "tier": "mod_up",
-            "primary": {
-              "name": "KODEX 코스닥150",
-              "code": "229200",
-              "lev": "+1x",
-              "note": "코스닥150 1배. 보수적 상승"
-            },
-            "alt": {
-              "name": "KODEX 코스닥150레버리지",
-              "code": "233740",
-              "lev": "+2x",
-              "note": "코스닥150 2배. 코스닥 상승 대표 베팅"
-            },
-            "sizing": "확신 보통 → 1배 위주. 2배는 소액으로만",
-            "warning": ""
-          },
-          "actual_up": 0,
-          "actual_ret": -0.025389849355325733,
-          "hit": false,
-          "vol_prob": 0.4569360494577886,
-          "vol_thr": 0.015,
-          "vol_level": "alert",
-          "vol_actual_big": true,
-          "vol_actual_ret": -0.025389849355325733
         }
       ]
     }
